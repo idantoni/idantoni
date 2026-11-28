@@ -21,6 +21,7 @@ I'm interested in **Data Science, Machine Learning and Data Engineering**, espec
 
 | 🧩 Project | 📚 Course | 💡 Description |
 |---|---|---|
+| 👟 **[StepWise](https://github.com/idantoni/StepWise)** | Process Mining and Intelligence | Smart-shoes gait monitoring for people with Parkinson's: a weekly classifier and four AI agents prepare a single report for the physiotherapist. 🏆 Best Idea Award · _work in progress_ |
 | 🚲 **NYC Citi Bike Forecasting** | Data Mining & Machine Learning | Bike-sharing demand forecasting using clustering, Random Forest and SARIMAX, with model evaluation and explainability. |
 | 💄 **Flaire** | Large-Scale & Multi-Structured Databases | Cosmetics review and recommendation platform developed with Java, Spring Boot, MongoDB and Neo4j. |
 | ☁️ **Distributed NLP Pipeline** | Cloud Computing | Distributed text processing using Hadoop MapReduce and Apache Spark, including word co-occurrence and PMI computation. |
