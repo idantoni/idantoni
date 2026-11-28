@@ -1,49 +1,64 @@
-# Hi! I'm Ilenia 👋
+# 👋 Hi, I'm Ilenia!
 
-## About me
+🎓 **Mathematics graduate** | 🤖 **MSc student in Artificial Intelligence and Data Engineering**
 
-I'm a Mathematics graduate, currently pursuing a Master's degree in **Artificial Intelligence and Data Engineering** at the University of Pisa.
+I'm currently pursuing my Master's degree at the **University of Pisa**. My background in Mathematics gives me a strong foundation in analytical thinking, statistics and problem-solving.
 
-My academic background combines mathematical foundations with programming and data analysis. I'm particularly interested in **Data Science and Machine Learning**, as well as the techniques used to process and manage large amounts of data.
+I'm interested in **Data Science, Machine Learning and Data Engineering**, especially in applying mathematical and computational methods to extract insights from data and solve real-world problems.
 
-- MSc student in Artificial Intelligence and Data Engineering – University of Pisa
-- BSc in Mathematics – University of Siena
-- Main interests: Data Analysis, Machine Learning, Statistical Modeling and Predictive Analytics
+---
 
-## Projects
+### 🎯 About Me
 
-| Project | Course | Description |
-|:---|:---|:---|
-| **NYC Citi Bike** | Data Mining and Machine Learning | Bike-sharing demand forecasting using clustering, Random Forest and SARIMAX, with model evaluation and SHAP-based explainability. |
-| **Flaire** | Large-Scale and Multi-Structured Databases | Development of a review and recommendation platform using Java, Spring Boot, MongoDB and Neo4j. |
-| **Distributed NLP Pipeline** | Cloud Computing | Distributed text analysis using Hadoop MapReduce and Apache Spark, including word co-occurrence and Pointwise Mutual Information (PMI) computation. |
+- 🎓 MSc in Artificial Intelligence and Data Engineering @ University of Pisa
+- 📐 BSc in Mathematics @ University of Siena
+- 📊 Interested in Data Analysis, Machine Learning and Statistical Modeling
+- 🌱 Currently expanding my knowledge in AI and data-driven technologies
 
-## Technical Skills
+---
 
-**Programming Languages**
-- Python
-- Java
-- SQL
-- MATLAB
+### 🚀 Projects
 
-**Data Science and Machine Learning**
-- Data Analysis and Preprocessing
-- Clustering
-- Regression and Predictive Modeling
+| 🧩 Project | 📚 Course | 💡 Description |
+|---|---|---|
+| 🚲 **NYC Citi Bike Forecasting** | Data Mining & Machine Learning | Bike-sharing demand forecasting using clustering, Random Forest and SARIMAX, with model evaluation and explainability. |
+| 💄 **Flaire** | Large-Scale & Multi-Structured Databases | Cosmetics review and recommendation platform developed with Java, Spring Boot, MongoDB and Neo4j. |
+| ☁️ **Distributed NLP Pipeline** | Cloud Computing | Distributed text processing using Hadoop MapReduce and Apache Spark, including word co-occurrence and PMI computation. |
+
+---
+
+### 🛠️ Tech Stack
+
+#### 💻 Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-orange?style=for-the-badge&logo=mathworks&logoColor=white)
+
+#### 📊 Data Science & Machine Learning
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+
+- Data Analysis & Preprocessing
+- Statistical Modeling
+- Clustering & Regression
 - Time Series Forecasting
-- Model Evaluation
-- Explainable AI
+- Model Evaluation & Explainability
 
-**Databases**
-- SQL
-- MongoDB
-- Neo4j
-- Redis (basic knowledge)
+#### 🗄️ Databases & Big Data
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Hadoop](https://img.shields.io/badge/Apache_Hadoop-FFCC00?style=for-the-badge&logo=apachehadoop&logoColor=black)
 
-**Tools and Frameworks**
-- Pandas, NumPy, Scikit-learn
-- Matplotlib
-- Apache Hadoop
-- Apache Spark
-- Spring Boot
-- Git
+#### 🔧 Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+
+---
+
+### 📫 Let's Connect!
+
+💼 [LinkedIn](www.linkedin.com/in/ilenia-d-antoni-256b09354)  
+📧 [Email](mailto:ilenia.dantoni@libero.it)
