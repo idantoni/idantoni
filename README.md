@@ -40,12 +40,6 @@ I'm interested in **Data Science, Machine Learning and Data Engineering**, espec
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
-- Data Analysis & Preprocessing
-- Statistical Modeling
-- Clustering & Regression
-- Time Series Forecasting
-- Model Evaluation & Explainability
-
 #### 🗄️ Databases & Big Data
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
@@ -55,10 +49,3 @@ I'm interested in **Data Science, Machine Learning and Data Engineering**, espec
 #### 🔧 Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-
----
-
-### 📫 Let's Connect!
-
-💼 [LinkedIn](www.linkedin.com/in/ilenia-d-antoni-256b09354)  
-📧 [Email](mailto:ilenia.dantoni@libero.it)
